@@ -1,0 +1,4 @@
+covid_19_clean_complete.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
